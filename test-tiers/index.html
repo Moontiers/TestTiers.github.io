@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestTiers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', 'Segoe UI', Helvetica, sans-serif;
+            letter-spacing: 2px;
+        }
+
+        body {
+            background-color: #000000;
+            color: #c51e1e;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+
+        nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 8%;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            color: #26b451;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .hero {
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            padding-left: 8%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            max-width: 600px;
+            z-index: 5;
+        }
+
+        .welcome-tag {
+            font-size: 0.8rem;
+            color: #a05555;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            font-weight: 800;
+            letter-spacing: 6px;
+        }
+
+        .title-solid {
+            font-size: 6.5rem;
+            font-weight: 900;
+            line-height: 0.9;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+
+        .title-outline {
+            font-size: 6.5rem;
+            font-weight: 900;
+            line-height: 0.9;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            color: transparent;
+            -webkit-text-stroke: 2px #ffffff;
+            margin-bottom: 30px;
+        }
+
+        .subtitle {
+            color: #888888;
+            font-size: 1rem;
+            line-height: 1.6;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 14px 28px;
+            border: 2px solid #ee3219;
+            color: #f80000;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: all 0.3s ease;
+            background: transparent;
+        }
+
+        .cta-button:hover {
+            background: #26b451;
+            color: #000000;
+        }
+
+        .heart-bg {
+            position: absolute;
+            right: 5%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40vw;
+            height: 40vw;
+            max-width: 500px;
+            max-height: 500px;
+            background-image: url('heart.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            image-rendering: pixelated;
+            z-index: 1;
+            mix-blend-mode: lighten;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Test Tiers 1.21+</div>
+        <div class="nav-links">
+            <a href="https://discord.gg/KGpArTyA9v">Get Tested</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p class="welcome-tag">Welcome to</p>
+            <h1 class="title-solid">TEST</h1>
+            <h1 class="title-outline">TIERS</h1>
+            <p class="subtitle">Your welcome to Test tier.</p>
+            <p class="subtitle">Your journey starts here.</p>
+
+            <a href="https://discord.gg/KGpArTyA9v" class="cta-button">Get Tested</a>
+        </div>
+
+        <div class="heart-bg"></div>
+    </section>
+
+</body>
+</html>
